@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Todo App</h3>
+
+<input type="text" id="t1">
+<button onclick="add()">Add</button>
+
+<ul id="list"></ul>
+
+<script>
+
+function add()
+{
+    var x = document.getElementById("t1").value;
+
+    var li = document.createElement("li");
+    li.innerHTML = x + " <button onclick='this.parentElement.remove()'>Delete</button>";
+
+    document.getElementById("list").appendChild(li);
+}
+
+</script>
+
+</body>
+</html>
